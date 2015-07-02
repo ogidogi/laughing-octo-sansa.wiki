@@ -6,6 +6,8 @@ Simple example how-to run Flume Agent with particular configuration below. Note,
 flume-ng agent -n flume1 -c conf -f ./kafka-examples/src/main/resources/flume.properties -Dflume.root.looger=DEBUG,console
 ```
 
+Refer to [flume.properties](https://github.com/ogidogi/laughing-octo-sansa/blob/master/kafka-examples/src/main/resources/flume.properties) for details. Kafka topic and HBase table with correlated column family should exist (check out [scripts](https://github.com/ogidogi/laughing-octo-sansa/tree/master/tools/scripts) folder for helpers). 
+
 Consider to use Flume interceptor/selector mechanism in case of custom event processing inside Flume workflow.
 
 ### Useful links
