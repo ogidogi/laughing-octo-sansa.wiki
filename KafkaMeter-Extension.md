@@ -1,4 +1,4 @@
-### KafkaMeter: Pairing Apache JMeter and Apache Kafka easy as pie
+### Pairing Apache JMeter and Apache Kafka easy as pie
 
 #### Usage
 * Install [new-api-kafkameter](https://github.com/EugeneYushin/new-api-kafkameter) project 
