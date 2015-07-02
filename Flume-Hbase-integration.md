@@ -3,7 +3,7 @@ As there're no needs in custom event processing logic, it's prefer to use source
 
 Simple example how-to run Flume Agent with particular configuration below. Note, you could use `Cloudera Manager GUI -> Flume Configuration` for the same purpose.  
 ```Shell
-flume-ng agent -n flume1 -c conf -f /mnt/data/workspace/laughing-octo-sansa/kafka-examples/src/main/resources/flume.properties -Dflume.root.looger=DEBUG,console
+flume-ng agent -n flume1 -c conf -f ./kafka-examples/src/main/resources/flume.properties -Dflume.root.looger=DEBUG,console
 ```
 
 Consider to use Flume interceptor/selector mechanism in case of custom event processing inside Flume workflow.
